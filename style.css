@@ -1,0 +1,317 @@
+.back1
+{
+background-color: black;
+color: ghostwhite;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+*::before,*::after
+{
+padding:0;
+margin:0;
+box-sizing:border-box;
+}
+/* nav tab css start here*/
+.grid-container1
+{
+display: grid;
+grid-template-columns: auto auto;
+margin-top: 30px;
+padding-left: 100px;
+padding-right: 100px;
+
+}
+
+.grid-items1{
+font-size:60px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.s1{
+color: #fe004f;
+}
+.s2
+{
+color: #fe004f;
+}
+
+.grid-items2{
+display: grid;
+grid-template-columns:  auto auto auto auto auto;
+margin-left:100px;
+}
+
+.grid-items2 > div
+{
+padding-top:30px;
+font-size:30px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.grid-items2> div > a 
+{
+text-decoration: none;
+color: ghostwhite;
+position: relative;
+}
+.grid-items2 > div > a::after
+{
+content:"";
+position:absolute;
+background-color: #FE004F;
+height:3px;
+width:0;
+left:0;
+bottom:-10px;
+transition:0.3s;
+}
+.grid-items2 > div > a:hover::after
+{
+width:100%;
+}
+/* nav tab css e[nd here*/
+/* header css starts here----*/
+.label1
+{
+font-size:50px;
+padding-left:150px;
+padding-right:100px;
+margin-top:200px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/*HEADER CSS END HERE--------*/
+.dfbg
+{
+background-color: rgb(20, 20, 20);
+margin-top:200px;
+}
+/* ABOUT CSS START here----------*/
+.grid-container2
+{
+display:grid;
+grid-template-columns: auto auto;
+padding-top:100px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+padding-left:150px;
+padding-right:200px;
+column-gap:60px;
+}
+
+
+.grid-item4
+{
+margin-left:100px;
+margin-right:100px;
+
+}
+
+.abt1{
+font-size:50px;
+margin-bottom: 0px;
+margin-top:20px;
+
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.abt2
+{
+font-size:20px;
+margin-top: 0px;
+
+color: #abab9c;
+}
+.education1
+{
+    text-decoration: underline;
+    color: #FE004F;
+    font-weight: bold;
+}
+.ig1
+{
+height: 600px;
+width: 400px;
+border-radius:30px;
+}
+
+.myservices
+{
+padding-left:150px;
+margin-top: 100px;
+
+}
+.my1
+{
+font-size: 50px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.grid-container3
+{
+display: grid;
+grid-template-columns: auto auto auto;
+}
+.card1
+{
+background-color:rgb(40, 40, 40); 
+width:390px;
+height:220px;
+border-radius: 20px;
+padding-top: 40px;
+padding-left: 40px;
+margin-right:20px;
+transition: background-color 0.5s, transform 0.5s;
+}
+.card1:hover 
+{
+background-color: #FE004F;
+transform: translateY(-10px);
+}
+.card1 > p
+{
+font-size:10px;
+}
+.card1 >a
+{
+text-decoration: none;
+color: white;
+}
+.portfolio
+{
+padding-left: 150px;
+margin-top: 200px;
+
+}
+.work1
+{
+font-size: 60px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.grid-container4 
+{
+display: grid;
+grid-template-columns: auto auto auto;
+}
+.p1
+{
+width:380px;
+height:550px;
+border-radius:20px;
+
+}
+.see
+{
+text-align: center;
+margin-top: 60px;
+font-size: 15px;
+width:200px;
+border: 1px solid #FE004F;
+margin-left:500px;
+margin-right:650px;
+border-radius:10px;
+}
+.see:hover
+{
+background-color: #FE004F;
+}
+.contact
+{
+padding-left: 100px;
+margin-top:200px;
+}
+.c1
+{
+font-size:50px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.grid-container5
+{
+display: grid;
+grid-template-columns: auto auto;
+column-gap:60px;
+}
+.grid-items11>.c2,.c3
+{
+font-size: 18px;
+margin-bottom: 50px;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.grid-items11>button>a
+{
+text-decoration: none;
+color: ghostwhite;
+}
+.grid-items11>button
+{
+font-size:15px;
+background-color: #fe004f;
+border-radius: 10px;
+border: none;
+width: 200px;
+text-align: center;
+padding: 10px;
+padding-top: 15px;
+margin-top:50px;
+}
+.grid-items12
+{
+margin-top:50px;
+
+}
+input
+{
+width:650px;
+height: 50px;
+background-color:#262626;
+border: none;
+border-radius:10px;
+color: white;
+padding-left: 15px;
+
+
+}
+.grid-items12>form >div
+{
+margin-bottom:20px;
+
+}
+textarea
+{
+background-color: #262626;
+border: none;
+border-radius:10px;
+color: white;
+padding-left: 15px;
+width:650px;
+height:180px;
+padding-top: 20px;
+
+}
+.grid-items12> form> div >button
+{
+font-size:15px;
+background-color: #fe004f;
+border-radius: 10px;
+border: none;
+width:150px;
+text-align: center;
+padding: 10px;
+padding-top: 15px;
+margin-top:10px; 
+color: ghostwhite;
+margin-bottom: 80px;
+}
+.foot1
+{
+background-color: #262626;
+text-align: center;
+height:60px;
+padding-top:20px;
+font-size: 15px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.f1
+{
+color: #fe004f;
+font-size: 30px;
+}
